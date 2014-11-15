@@ -1,4 +1,15 @@
-## Individual Performance
+### Web UI Performance
+
+Speed, Performance, and Human Perception  
+https://www.youtube.com/watch?v=7ubJzEi3HuA
+
+Delivering the Goods  
+https://www.youtube.com/watch?v=R8W_6xWphtw
+
+UI Algorithms  
+https://www.youtube.com/watch?v=90NsjKvz9Ns&feature=youtu.be
+
+### Individual Performance
 
 - [[Biohacking]]
 - [[Clean Code]]
