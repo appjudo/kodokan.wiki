@@ -1,3 +1,10 @@
+### Individual Performance
+
+- [[Biohacking]]
+- [[Clean Code]]
+- [[Lists]]
+- [[Speed Reading]]
+
 ### Web UI Performance
 
 Speed, Performance, and Human Perception  
@@ -17,10 +24,3 @@ http://d3js.org
 Paper.js  
 http://paperjs.org
 http://paperjs.org/examples/
-
-### Individual Performance
-
-- [[Biohacking]]
-- [[Clean Code]]
-- [[Lists]]
-- [[Speed Reading]]
