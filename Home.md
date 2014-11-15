@@ -1,6 +1,6 @@
 A new and growing assortment of resources for better software design and development.
 
-### Individual Performance
+### Developer Performance
 
 - [[Biohacking]]
 - [[Clean Code]]
