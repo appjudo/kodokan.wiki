@@ -28,3 +28,7 @@ However, be careful with higher doses, because you may deplete your serotonin su
 #### 5-HTP or L-Tryptophan
 
 These supplements are building blocks to produce more serotonin in your brain.  They help to restore the serotonin used up by L-Tyrosine.  Serotonin helps you feel calm, happy, peaceful... and ready to sleep.  So it's best to take these supplements just before bedtime.  They'll get your serotonin levels up so that you can take your L-Tyrosine in the morning.
+
+#### Water
+
+You've heard it many times, but it's true: drink lots of water to keep your body functioning well. They say that when you start to feel thirsty, you're already getting dehydrated.  Drink clean, filtered water.  I like to buy bottled purified water so that I can stash it all over my home and never have to wait on pitcher refill to filter through.
