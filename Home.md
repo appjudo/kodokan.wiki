@@ -1,3 +1,5 @@
+A new and growing assortment of resources for better software design and development, in all aspects.
+
 ### Individual Performance
 
 - [[Biohacking]]
