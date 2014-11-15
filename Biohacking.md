@@ -11,7 +11,7 @@ If you consume more than 8,000 mg of vitamin C in a short period, you many exper
 
 Beware that stopping a Vitamin C mega dose routine may cause some withdrawal symptoms. These can be avoided by tapering off by lowering the dose over a week.
 
-Note: Some people consider the above doses excessive and perhaps harmful. [[Read more here.|http://curezone.com/forums/am.asp?i=1530791]]
+Note: Some people consider the above Vitamin C doses excessive and perhaps harmful. [[Read more here.|http://curezone.com/forums/am.asp?i=1530791]]
 
 #### Vitamin B (B5, B6, B12)
 
