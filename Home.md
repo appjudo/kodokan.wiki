@@ -9,6 +9,15 @@ https://www.youtube.com/watch?v=R8W_6xWphtw
 UI Algorithms  
 https://www.youtube.com/watch?v=90NsjKvz9Ns&feature=youtu.be
 
+### Web Visualization
+
+D3.js  
+http://d3js.org
+
+Paper.js  
+http://paperjs.org
+http://paperjs.org/examples/
+
 ### Individual Performance
 
 - [[Biohacking]]
