@@ -75,3 +75,11 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `:` | Ternary operator | YES | YES | `result = condition ? 'this' : 'that'` |
 | `(` | Keyword phrase | YES | NO | `if (result) {` |
 | `)` | Keyword phrase | NO | YES | `while (condition) {` |
+| `{` | Code block | YES | YES | `function() { return true; }` |
+| `}` | Code block | YES | YES | `} else {` |
+| `{` | Hash object literal | YES | NO | `colors = {red: '#f00', blue: '#00f'}` |
+| `}` | Hash object literal | NO | YES | `ages = {'Angela': 9, 'George': 7}` |
+| `[` | Hash object  access | NO | NO | `backgroundColor = colors['red']` |
+| `]` | Hash object access | NO | NO | `age = ages[name]` |
+| `[` | Array literal | YES | NO | `foods = ['chicken', 'steak', 'fish']` |
+| `]` | Array literal | NO | NO | `['chicken', 'steak', 'fish']` + [`salad`] |
