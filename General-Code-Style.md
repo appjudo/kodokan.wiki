@@ -103,6 +103,8 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `;` | Loop statement | After | `for (var i = 0; i < MAX; i++) {` |
 | `:` | Key-value separator | After | `firstName: 'John',` |
 | `:` | Ternary operator | Around | `result = condition ? 'this' : 'that'` |
+| `?` | Ternary operator | Around | `result = condition ? 'this' : 'that'` |
+| `?` | Existence operator | Around | `return unless user?.hasAccess 'admin'` |
 | `(` | Expression group | Before | `if (result) {` |
 | `)` | Expression group | After | `while (condition) {` |
 | `{` | Code block | Around | `function() { return true; }` |
