@@ -22,7 +22,7 @@ Exception: when a line runs long, we break it into multiple lines so that we don
 
 #### Variable and Function Naming
 
-**Each code language has its own naming conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our codebases.
+**Each code language has its own naming conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our code, no matter which languages they work with.
 
 In all languages except CSS/Sass, we use `CapitalizedCamelCase` for class names and `ALL_CAPS_UNDERSCORE_CASE` for constant values.
 
