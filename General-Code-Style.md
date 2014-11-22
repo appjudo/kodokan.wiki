@@ -98,7 +98,7 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 
 | | Context | Space | Example |
 | ------ | ------- | ------ | ----- | ------- |
-| `,` | Arg separator | After | `call(this, items, callback)` |
+| `,` | Argument separator | After | `call(this, items, callback)` |
 | `;` | Line ending | None | `alert('Hello');` |
 | `;` | Loop statement | After | `for (var i = 0; i < MAX; i++) {` |
 | `:` | Key-value separator | After | `firstName: 'John',` |
