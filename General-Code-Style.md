@@ -117,3 +117,7 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `]` | Hash object access | None | `var age = ages[name];` |
 | `[` | Array literal | None | `sort(['Tom', 'Dick', 'Harry'])` |
 | `]` | Array literal | None | `sum([2, 5, 6, 8, 10, 14])` |
+
+#### File Names
+
+Except where noted in the language-specific code style guides, we use `underscore_case.ext` when naming code and other asset files (such as images, videos, etc.).
