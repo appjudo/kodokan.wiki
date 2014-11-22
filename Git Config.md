@@ -1,5 +1,5 @@
     # Used as default for commit messages
-    # can override in project-specific .git/config file
+    # (Override in project-specific .git/config file)
     [user]
       name = Your Full Name
       email = your@email.com
