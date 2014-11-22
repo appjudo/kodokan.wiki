@@ -22,7 +22,7 @@ In most cases, **shorter code is better.** Less code means we spend less time re
 
 However, we should not sacrifice clarity just to get shorter code. Code that has been shortened with esoteric symbols can be harder to read, and abbreviations are often vague and confusing, defeating the objective of quick reading and understanding.
 
-In general, fewer lines of code are better, so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, unless the statements are trivial, such as empty functions or postfix conditionals:
+In general, **fewer lines of code are better,** so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, unless the statements are trivial, such as empty functions or postfix conditionals:
 
     # Ruby
     def do_nothing; end
@@ -33,7 +33,7 @@ In general, fewer lines of code are better, so we can see more of the code struc
     # CoffeeScript
     return unless someVariable?.match /\S/
 
-When a line runs long (over 110 columns), we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
+**When a line runs long (over 110 columns),** we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
 
 ### Specific Guidelines
 
