@@ -66,7 +66,7 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 
 **Follow these context-specific rules for spacing before and after symbols:**
 
-| Symbol | Context | Space | Example |
+| | Context | Space | Example |
 | ------ | ------- | ------ | ----- | ------- |
 | `,` | Arg separator | After | `call(this, items, callback)` |
 | `;` | Line ending | None | `alert('Hello');` |
