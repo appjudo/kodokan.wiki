@@ -5,7 +5,7 @@
 1. Our production (end-user-ready) branch is called `master`.
 1. **We never commit directly to the `develop` or `master` branches.**
 1. We use feature branches to merge new code into `develop`.
-1. We use release and bug-fix branches to merge new code into `master`.
+1. We use release and hot-fix branches to merge new code into `master`.
 
 #### Feature Branches
 
@@ -120,6 +120,26 @@ When it's time to release to production, we merge the release branch into the `m
 
     # Delete the release branch
     git branch -D release/yyyy-mm-dd
+
+#### Hot Fixes
+
+If an urgent bug is found in production, we create a hot-fix branch from the `master` branch:
+
+    git checkout master
+    git pull
+    git checkout -b hotfix/some-description-here
+
+We make the necessary fix, then push the hot-fix branch for code review, **targeting merge to master**. After the reviewer merges to master, we also merge the hot-fix into develop and any current release branch:
+
+    git checkout develop
+    git pull
+    git merge hotfix/some-description-here
+    git push
+
+    git checkout release/yyyy-mm-dd
+    git pull
+    git merge hotfix/some-description-here
+    git push
 
 #### Git-flow Scripts
 
