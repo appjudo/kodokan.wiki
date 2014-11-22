@@ -47,7 +47,7 @@ We push feature branches to the project's shared repository (GitHub, Stash, etc.
 
 #### Force-Pushing
 
-If you revise your feature branch history after you have already pushed it, the remote may reject it when you try to push again. You can use `git push -f` to force-push changes to your own feature branches. If someone else is also working on your feature branch, let them know before you force-push. They may be working on something that will be very hard to merge if you force-push.
+If you revise your feature branch history after you have already pushed it, the remote repo may reject it when you try to push again. You can use `git push -f` to force-push changes to your own feature branches. If someone else is also working on your feature branch, let them know before you force-push. They may be working on something that will be very hard to merge if you force-push.
 
 **Never force-push on a shared branch** (such as `develop`, `master`, or any release) **unless you (1) have explained your reasons to the team, (2) obtained approval from EVERYONE, AND (3) are absolutely sure that you know what you are doing.** There is a high risk of data loss when force-pushing to a shared branch, which means lost features and bug fixes, which can go undetected and cause all kinds of problems down the road. Do not treat this lightly. If you think you need to force-push, talk to the team and get approval and help.
 
