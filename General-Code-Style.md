@@ -12,7 +12,7 @@ Before we learned to write in code, we spent most of our lives reading and writi
 
 In most cases, **shorter code is better.** Fewer lines of code means we can see more functionality on the screen at one time.
 
-Exception: When a line runs long (>100 chars), we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling.
+Exception: When a line runs long (over 110 chars), we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling.
 
 #### Noise Reduction
 
