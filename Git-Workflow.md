@@ -169,6 +169,6 @@ With Git interactive rebase, you can:
 - split a single commit into multiple smaller commits
 - add or remove a commit anywhere in the history
 
-To learn more, see [[Rewriting Git History|http://git-scm.com/book/en/v2/Git-Tools-Rewriting-History]].
-
 **Do not revise the history of commits of shared branches** (such as `develop`, `master`, or any release). You may revise the history of your own feature branches as long as you don't touch any commits that came from the source branch (e.g. `develop` or `master`).
+
+To learn more about interactive rebase, see [[Rewriting Git History|http://git-scm.com/book/en/v2/Git-Tools-Rewriting-History]].
