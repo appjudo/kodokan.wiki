@@ -19,7 +19,7 @@ To create a feature branch:
 
 We push feature branches to the project's shared repository (GitHub, Stash, etc.) for code review. Upon successful code review and QA, the feature branch is merged into develop.
 
-If you set `push.default = current` in your `~/.gitconfig` file, then you can `git push` from your branch to create the same branch on the remote shared repository, without specifying the remote repo or branch names. See [[Git Config]].
+**Tip:** Add `push.default = current` in your `~/.gitconfig` file. Then you can simply run `git push` from your feature branch to create the same branch on the remote shared repository, without specifying the remote repo or branch names. See [[Git Config]] for other helpful configuration options.
 
 #### Release Branches
 
