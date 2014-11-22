@@ -2,7 +2,7 @@
 
 **We care about code style because good style makes us faster and prevents errors.**
 
-We write code once, but we may re-read that same code many times. We review our own code, and we read each other's code. When we have to add or change something later, we often have to read the code again to remember what it does. **Therefore code should be written well for easy reading.**
+We write code once, but we may re-read that same code many times. We frequently review our own code and read each other's code. When we have to add or change something later, we often have to read the code again to remember what it does. **Therefore code should be written well for easy reading.**
 
 #### Linguistic Model
 
