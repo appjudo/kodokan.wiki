@@ -45,6 +45,12 @@ We push feature branches to the project's shared repository (GitHub, Stash, etc.
 
 **Tip:** Add `push.default = current` to your `~/.gitconfig` file. Then you can simply run `git push` from your feature branch to create the same branch on the remote shared repository, without specifying the remote repo or branch names. See [[Git Config]] for other helpful configuration options.
 
+#### Force Push
+
+If you revise your feature branch history after you have already pushed it, the remote may reject it when you try to push again. You can use `git push -f` to force-push changes to your own feature branches. If someone else is also working on your feature branch, let them know before you force-push. They may be working on something that will be very hard to merge if you force-push.
+
+**Never force-push on a shared branch such as `develop`, `master`, or `release` unless you have explained your reasons, obtained approval from the rest of the team, AND are absolutely sure that you know what you are doing.** There is a high risk of data loss when force pushing to a shared branch, which means lost features and bug fixes, which can go undetected and cause all kinds of problems down the road. Do not treat this lightly. If you think you need to force-push, talk to the team and get approval and help.
+
 #### Release Branches
 
 Periodically, we create a **release** branch, when we intend to release new features to end users (aka "production").  The naming syntax is `release/yyyy-mm-dd`, where the date is of the expected day of release to production.
@@ -164,7 +170,3 @@ With Git interactive rebase, you can:
 - add or remove a commit anywhere in the history
 
 **With great power comes great responsibility.** Do not revise the history of commits of shared branches such as `develop`, `master`, or any release branch. You may revise the history of your own feature branches as long as you don't touch any commits that came from the source branch (`develop` or `master`).
-
-If you revise your feature branch history after you have already pushed it, the remote may reject it when you try to push again. You can use `git push -f` to force-push changes to your own feature branches. If someone else is also working on your feature branch, let them know before you force-push. They may be working on something that will be very hard to merge if you force-push.
-
-**Never force-push on a shared branch such as `develop`, `master`, or `release` unless you have explained your reasons, obtained approval from the rest of the team, AND are absolutely sure that you know what you are doing.** There is a high risk of data loss when force pushing to a shared branch, which means lost features and bug fixes, which can go undetected and cause all kinds of problems down the road. Do not treat this lightly. If you think you need to force-push, talk to the team and get approval and help.
