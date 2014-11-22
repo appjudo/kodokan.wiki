@@ -40,9 +40,15 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **When a line runs long (over 110 columns),** we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
 
-#### Variable and Function Naming
+#### Abbreviations
 
-**Do not use abbreviations.** Your abbreviations may not make sense to someone else, and we should not burden each other to learn and remember our arbitrary abbreviations. In a few months, even you might not remember what your abbreviations meant, and then you'll be burdening yourself to understand them. Avoid the trouble and spell everything out. This includes loop iterators; instead of `i` and `j`, use names that describe what you are iterating, such as `rowIndex` or `userIndex`. The following are allowed exceptions: `el` (element), `url`, `uri`, `http`, `ajax`, `ssl`, and `ssh`.
+**Do not use abbreviations.** Your abbreviations may not make sense to someone else, and we should not burden each other to learn and remember our arbitrary abbreviations. In a few months, even you might not remember what your abbreviations meant, and then you'll be burdening yourself to understand them. Avoid the trouble and spell everything out.
+
+**Loop iterator variables are not excepted from this rule.** Instead of `i` and `j`, use names that describe what you are iterating, such as `rowIndex` or `userIndex`.
+
+**There are very few allowed exceptions:** `el` (element), `url`, `uri`, `http`, `ajax`, `ssl`, and `ssh`.
+
+#### Variable and Function Case
 
 **Each code language has its own name-case conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our code, no matter which languages they work with.
 
