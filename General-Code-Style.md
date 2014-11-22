@@ -82,4 +82,4 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `[` | Hash object  access | None | `backgroundColor = colors['red']` |
 | `]` | Hash object access | None | `age = ages[name]` |
 | `[` | Array literal | None | `foods = ['chicken', 'steak', 'fish']` |
-| `]` | Array literal | None | `['chicken', 'steak', 'fish'] + ['soup', 'salad']` |
+| `]` | Array literal | None | `sum([2, 5, 6, 8, 10, 14])` |
