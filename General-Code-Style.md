@@ -63,7 +63,7 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **Loop iterator variables are NOT excepted from this rule.** Instead of `i` and `j`, use names that describe what you are iterating, such as `rowIndex` or `userIndex`.
 
-**There are very few allowed exceptions:** `el` (element), `url`, `uri`, `http`, `ajax`, `ssl`, and `ssh`.
+**There are very few allowed exceptions:** `el` (element), `url`, `uri`, `http`, `ajax`, `json`, `ssl`, and `ssh`.
 
 #### Variable and Function Case
 
