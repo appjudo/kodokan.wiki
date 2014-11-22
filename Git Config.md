@@ -1,4 +1,5 @@
-    # Used as default for commit messages; can override in project-specific .git/config file
+    # Used as default for commit messages
+    # can override in project-specific .git/config file
     [user]
       name = Your Full Name
       email = your@email.com
@@ -8,12 +9,13 @@
       user = your-github-username
       token = your-github-token-hash
 
-    # To push current branch to remote, without need for repo or branch name args
+    # To push current branch to remote without repo or branch args
     [push]
       default = current
 
     [core]
-      # Set any text editor you prefer (for commit messages, interactive rebase, etc.)
+      # Set any text editor you prefer (for commit messages,
+      # interactive rebase, etc.)
       editor = nano
 
       # Make a list of filenames to exclude from all repos
