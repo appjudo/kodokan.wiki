@@ -72,11 +72,11 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `;` | Line ending | None | `alert('Hello');` |
 | `;` | Loop statement | After | `for (var i = 0; i < MAX; i++) {` |
 | `:` | Key-value separator | After | `firstName: 'John',` |
-| `:` | Ternary operator | Before/After | `result = condition ? 'this' : 'that'` |
+| `:` | Ternary operator | Around | `result = condition ? 'this' : 'that'` |
 | `(` | Expression group | Before | `if (result) {` |
 | `)` | Expression group | After | `while (condition) {` |
-| `{` | Code block | Before/After | `function() { return true; }` |
-| `}` | Code block | Before/After | `} else {` |
+| `{` | Code block | Around | `function() { return true; }` |
+| `}` | Code block | Around | `} else {` |
 | `{` | Hash object literal | None | `colors = {red: '#f00', blue: '#00f'}` |
 | `}` | Hash object literal | None | `ages = {'Angela': 9, 'George': 7}` |
 | `[` | Hash object  access | None | `backgroundColor = colors['red']` |
