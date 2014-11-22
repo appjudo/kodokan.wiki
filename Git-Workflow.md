@@ -45,7 +45,7 @@ We push feature branches to the project's shared repository (GitHub, Stash, etc.
 
 **Tip:** Add `push.default = current` to your `~/.gitconfig` file. Then you can simply run `git push` from your feature branch to create the same branch on the remote shared repository, without specifying the remote repo or branch names. See [[Git Config]] for other helpful configuration options.
 
-#### Force Push
+#### Force-Pushing
 
 If you revise your feature branch history after you have already pushed it, the remote may reject it when you try to push again. You can use `git push -f` to force-push changes to your own feature branches. If someone else is also working on your feature branch, let them know before you force-push. They may be working on something that will be very hard to merge if you force-push.
 
