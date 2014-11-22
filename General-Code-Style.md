@@ -44,7 +44,7 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **Avoid inline comments.** We prefer to put comments on the line above and comment the entire line.
 
-Therefore, we **do not use `/*` and `*/` to mark comments.** Instead, we use `//` or `#` to start comments, which continue through the end of the line. When commenting multiple lines, precede each line with `//` or `#`.
+**Do not use `/*` and `*/` to mark comments.** Instead, we use `//` or `#` to start comments, which continue through the end of the line. When commenting multiple lines, precede each line with `//` or `#`.
 
 **Add a space after each `//` and `#`** to make the following word easier to read.
 
