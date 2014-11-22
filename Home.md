@@ -1,4 +1,18 @@
-A new and growing assortment of resources for better software design and development.
+A growing assortment of resources for better software design and development.
+
+### Best Practices
+
+The core techniques of working with AppJudo.
+
+- [[Git Workflow]]
+- Coding
+  - [[General Code Style]]
+  - [[JavaScript]]
+  - [[CoffeeScript]]
+  - [[CSS, SCSS, Sass]]
+  - [[Slim, Skim, Plim]]
+  - [[Objective C]]
+  - [[Python]]
 
 ### Developer Performance
 
