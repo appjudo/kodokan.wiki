@@ -60,7 +60,7 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 
 **Put a space after keywords** such as `if`, `else`, `while`, `for`, `switch`, etc. This makes it easy to tell them apart from function calls. **These keywords are not functions,** and we don't want them to look like functions, because that is confusing.
 
-**Put space before and after all operators,** including `=`, `==`, `!==`,  `||`, `&&`, `|`, `&`, `^`, `+`, `-`, `*`, `/`, `**`, `<<`, `>>`, `+=`, `*=`, `/=`, `**=`, `<<=`, `>>=`, and `.`/`.=` (for PHP string concatenation).
+**Put space before and after all operators,** including `=`, `==`, `!==`,  `||`, `&&`, `|`, `&`, `^`, `+`, `-`, `*`, `/`, `**`, `<<`, `>>`, `+=`, `*=`, `/=`, `**=`, `<<=`, and `>>=`.
 
 **Do not put space after `!`** when used to negate a boolean expression.
 
