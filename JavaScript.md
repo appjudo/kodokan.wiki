@@ -4,6 +4,6 @@
 
 [[Video (Presented at Google)|https://www.youtube.com/watch?v=hQVTIJBZook]]
 
-[[Book (Amazon)|http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1?ie=UTF8&qid=1416674773&sr=8-1&keywords=good+parts]].
+[[Book (Amazon)|http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1?ie=UTF8&qid=1416674773&sr=8-1&keywords=good+parts]]
 
 [[Crockford's JavaScript Web Site|http://javascript.crockford.com]
