@@ -27,7 +27,7 @@ Exception: when a line runs long, we break it into multiple lines so that we don
 In all languages, we use:
 - `ALL_CAPS_UNDERSCORE_CASE` for constant values
 - `CapitalizedCamelCase` for class names
-  - except CSS/Sass, where class names are `hyphen-case`
+  - except in CSS/Sass/SCSS, where class names are `hyphen-case`
 
 | Language | Variable/Function Names |
 | -------- | ----------------------- |
