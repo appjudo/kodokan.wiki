@@ -42,7 +42,7 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 #### Abbreviations
 
-**Do not use abbreviations.** Your abbreviations may not make sense to someone else, and we should not burden each other to learn and remember our arbitrary abbreviations. In a few months, even you might not remember what your abbreviations meant, and then you'll be burdening yourself to understand them. Avoid the trouble and spell everything out.
+**Do not use abbreviations.** Your abbreviations may not make sense to someone else, and in a few months, they make not make sense to you either. We should not waste our mental energy on deciphering and remembering arbitrary abbreviations. Avoid the trouble and spell everything out.
 
 **Loop iterator variables are not excepted from this rule.** Instead of `i` and `j`, use names that describe what you are iterating, such as `rowIndex` or `userIndex`.
 
