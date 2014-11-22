@@ -1,6 +1,7 @@
-A growing assortment of resources for better software design and development.
+### kodokan
+#### *n.* place to study the ways of AppJudo
 
-### Best Practices
+#### Best Practices
 
 The core techniques of working with AppJudo.
 
@@ -14,14 +15,14 @@ The core techniques of working with AppJudo.
   - [[Objective C]]
   - [[Python]]
 
-### Developer Performance
+#### Developer Performance
 
 - [[Biohacking]]
 - [[Clean Code]]
 - [[Lists]]
 - [[Speed Reading]]
 
-### Web UI Performance
+#### Web UI Performance
 
 Speed, Performance, and Human Perception  
 https://www.youtube.com/watch?v=7ubJzEi3HuA
@@ -32,7 +33,7 @@ https://www.youtube.com/watch?v=R8W_6xWphtw
 UI Algorithms  
 https://www.youtube.com/watch?v=90NsjKvz9Ns&feature=youtu.be
 
-### Web Visualization
+#### Web Visualization
 
 D3.js  
 http://d3js.org
