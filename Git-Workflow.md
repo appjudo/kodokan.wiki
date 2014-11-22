@@ -1,6 +1,4 @@
-### Branches
-
-Key concepts:
+#### Key Concepts
 
 1. We follow the [[git-flow branching model|http://nvie.com/posts/a-successful-git-branching-model/]].
 1. Our shared development branch is called `develop`.
