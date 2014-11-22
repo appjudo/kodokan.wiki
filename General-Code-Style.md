@@ -44,8 +44,8 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **Use comments sparingly.** Here are some good reasons to comment:
 
-- to explain something tricky that might not make sense later on
 - to explain the purpose of a function or variable (though the purpose of each function or variable should be obvious from its name)
+- to explain something tricky that might not make sense later on
 - to note things to do later: `// TODO: Refactor this code.`
 - to note bugs that need to be fixed: `// FIX: This fails when input is blank.`
 
