@@ -66,20 +66,20 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 
 **Follow these context-specific rules for spacing before and after symbols:**
 
-| Symbol | Context | Before | After | Example |
+| Symbol | Context | Space | Example |
 | ------ | ------- | ------ | ----- | ------- |
-| `,` | Arg separator | NO | YES | `call(this, items, callback)` |
-| `;` | Line ending | NO | NO | `alert('Hello');` |
-| `;` | Loop statement | NO | YES | `for (var i = 0; i < MAX; i++) {` |
-| `:` | Key-value separator | NO | YES | `firstName: 'John',` |
-| `:` | Ternary operator | YES | YES | `result = condition ? 'this' : 'that'` |
-| `(` | Keyword phrase | YES | NO | `if (result) {` |
-| `)` | Keyword phrase | NO | YES | `while (condition) {` |
-| `{` | Code block | YES | YES | `function() { return true; }` |
-| `}` | Code block | YES | YES | `} else {` |
-| `{` | Hash object literal | YES | NO | `colors = {red: '#f00', blue: '#00f'}` |
-| `}` | Hash object literal | NO | YES | `ages = {'Angela': 9, 'George': 7}` |
-| `[` | Hash object  access | NO | NO | `backgroundColor = colors['red']` |
-| `]` | Hash object access | NO | NO | `age = ages[name]` |
-| `[` | Array literal | NO | NO | `foods = ['chicken', 'steak', 'fish']` |
-| `]` | Array literal | NO | NO | `['chicken', 'steak', 'fish'] + ['soup', 'salad']` |
+| `,` | Arg separator | After | `call(this, items, callback)` |
+| `;` | Line ending | None | `alert('Hello');` |
+| `;` | Loop statement | After | `for (var i = 0; i < MAX; i++) {` |
+| `:` | Key-value separator | After | `firstName: 'John',` |
+| `:` | Ternary operator | Before/After | `result = condition ? 'this' : 'that'` |
+| `(` | Expression group | Before | `if (result) {` |
+| `)` | Expression group | After | `while (condition) {` |
+| `{` | Code block | Before/After | `function() { return true; }` |
+| `}` | Code block | Before/After | `} else {` |
+| `{` | Hash object literal | None | `colors = {red: '#f00', blue: '#00f'}` |
+| `}` | Hash object literal | None | `ages = {'Angela': 9, 'George': 7}` |
+| `[` | Hash object  access | None | `backgroundColor = colors['red']` |
+| `]` | Hash object access | None | `age = ages[name]` |
+| `[` | Array literal | None | `foods = ['chicken', 'steak', 'fish']` |
+| `]` | Array literal | None | `['chicken', 'steak', 'fish'] + ['soup', 'salad']` |
