@@ -94,7 +94,7 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 
 **Do not put space after `!`** when used to negate a boolean expression.
 
-**Follow these context-specific rules for spacing before and after symbols:**
+**Follow these context-specific rules** for spacing before and after other symbols:
 
 | | Context | Space | Example |
 | ------ | ------- | ------ | ----- | ------- |
