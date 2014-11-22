@@ -19,7 +19,7 @@ To create a feature branch:
 
 We recommend that you **commit small changes often** to your feature branches. This allows you to undo things easily if you go down the wrong path.
 
-We also recommend that you update your branch with new stuff from `develop` at least once a day, preferably more. **You should use `rebase` instead of `merge` to bring new stuff from develop into your feature branches. Here's how:
+We also recommend that you update your branch with new stuff from `develop` at least once a day, preferably more. **You should use `rebase` instead of `merge`** to bring new stuff from develop into your feature branches. Here's how:
 
     # First, commit or stash your uncommitted changes
     git add .
