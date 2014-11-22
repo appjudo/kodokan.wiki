@@ -6,7 +6,7 @@
 
 CoffeeScript compiles to JavaScript, so it's important to understand the good and bad parts of JavaScript when working with CoffeeScript. See our [[JavaScript]] guide.
 
-CoffeeScript resolves some of the bad parts of JavaScript, as described in the Little Book of CoffeeScript below.
+CoffeeScript resolves some of the bad parts of JavaScript. For example, CoffeeScript adds `var` to variable names when compiling to JavaScript, so you don't need to worry about accidental global variables. (Use `window.SomeNamespace = { ... }` to define a global variable namespace in web browsers.) Also, `==` and `!=` in CoffeeScript compile to `===` and `!==` in JavaScript, so you don't have to worry about that. See more details in the Little Book of CoffeeScript, below.
 
 #### Little Book of CoffeeScript
 
