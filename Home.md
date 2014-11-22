@@ -2,9 +2,7 @@
 ##### *n.* place to study the ways of AppJudo  
 (based on the original Kodokan judo school and temple in Tokyo; from Japanese words *ko* "to lecture", *do* "way", *kan* "public building")
 
-#### Waza
-
-The core techniques of working with AppJudo.
+#### Core Techniques and Practices
 
 - [[Git Workflow]]
 - Coding
