@@ -49,7 +49,7 @@ We push feature branches to the project's shared repository (GitHub, Stash, etc.
 
 If you revise your feature branch history after you have already pushed it, the remote may reject it when you try to push again. You can use `git push -f` to force-push changes to your own feature branches. If someone else is also working on your feature branch, let them know before you force-push. They may be working on something that will be very hard to merge if you force-push.
 
-**Never force-push on a shared branch** (such as `develop`, `master`, or release) **unless (1) you have explained your reasons to the team, (2) obtained approval from EVERYONE, AND (3) are absolutely sure that you know what you are doing.** There is a high risk of data loss when force pushing to a shared branch, which means lost features and bug fixes, which can go undetected and cause all kinds of problems down the road. Do not treat this lightly. If you think you need to force-push, talk to the team and get approval and help.
+**Never force-push on a shared branch** (such as `develop`, `master`, or any release) **unless (1) you have explained your reasons to the team, (2) obtained approval from EVERYONE, AND (3) are absolutely sure that you know what you are doing.** There is a high risk of data loss when force pushing to a shared branch, which means lost features and bug fixes, which can go undetected and cause all kinds of problems down the road. Do not treat this lightly. If you think you need to force-push, talk to the team and get approval and help.
 
 #### Release Branches
 
@@ -169,4 +169,4 @@ With Git interactive rebase, you can:
 - split a single commit into multiple smaller commits
 - add or remove a commit anywhere in the history
 
-**Do not revise the history of commits of shared branches** (such as `develop`, `master`, or release). You may revise the history of your own feature branches as long as you don't touch any commits that came from the source branch (e.g. `develop` or `master`).
+**Do not revise the history of commits of shared branches** (such as `develop`, `master`, or any release). You may revise the history of your own feature branches as long as you don't touch any commits that came from the source branch (e.g. `develop` or `master`).
