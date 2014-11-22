@@ -26,7 +26,7 @@ However, we should not sacrifice clarity just to get shorter code. Code that has
 
 #### Line Breaks
 
-In general, **fewer lines of code are better,** so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, unless the statements are trivial, such as empty functions or postfix conditionals:
+In general, **fewer lines of code are better,** so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, except for trivial functions and postfix conditionals:
 
     # Ruby
     def do_nothing; end
