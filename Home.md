@@ -2,7 +2,7 @@
 ##### *n.* place to study the ways of AppJudo  
 (based on the *kodokan* temple of judo in Tokyo, originally from Japanese *ko* "to lecture", *do* "way", *kan* "public building")
 
-#### Kata Fundamentals
+#### Kata (Fundamentals)
 
 The core techniques of working with AppJudo.
 
