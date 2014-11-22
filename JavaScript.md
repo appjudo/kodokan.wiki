@@ -1,6 +1,6 @@
 #### JavaScript: The Good Parts
 
-*JavaScript: The Good Parts* by Douglas Crockford is one of the best resources to learn about the many problems with JavaScript and how you can make the best use of this language. Everyone should watch the video below, and the book is also an entertaining and quick read and good reference.
+*JavaScript: The Good Parts* by Douglas Crockford is one of the best resources to learn about the many problems with JavaScript and how you can make good use of this language. Everyone should watch the video below, and the book is also an entertaining and quick read and lasting reference.
 
 [[Video (Presented by Crockford at Google)|https://www.youtube.com/watch?v=hQVTIJBZook]]
 
