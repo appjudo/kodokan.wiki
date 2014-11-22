@@ -10,7 +10,7 @@ CoffeeScript resolves some of the bad parts of JavaScript, as described in the L
 
 #### Little Book of CoffeeScript
 
-To dive deeper into how to use classes, comprehensions, and other concepts, read the quick [[Little Book of CoffeeScript|http://arcturo.github.io/library/coffeescript/].
+To dive deeper into how to use classes, comprehensions, and other concepts, read the quick [[Little Book of CoffeeScript|http://arcturo.github.io/library/coffeescript/]].
 
 #### Additional Recipes
 
