@@ -40,6 +40,20 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **When a line runs long (over 110 columns),** we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
 
+#### Comments
+
+**Avoid inline comments.** We prefer to put comments on the line above and comment the entire line.
+
+Therefore, we **do not use `/*` and `*/` to mark comments.** Instead, we use `//` and `#` to start comments. Add a space after `//` and `#` to make the first word of the comment easier to read.
+
+**Write comments in whole sentences** with first letter capitalized and ending periods.
+
+**Use comments sparingly.** Here are some good reasons to comment:
+
+- to explain something tricky that might not make sense later on
+- to note things to do later: `// TODO: Refactor this code.`
+- to note bugs that need to be fixed: `// FIX: This fails when input is blank.`
+
 #### Abbreviations
 
 **Do not use abbreviations.** Your abbreviations may not make sense to someone else, and in a few months, they make not make sense to you either. We should not waste our mental energy on deciphering and remembering arbitrary abbreviations. Avoid the trouble and spell everything out.
@@ -88,10 +102,6 @@ However, when mixing string literals and variable expressions, **we use interpol
 
      # PHP
      "Hello, {$firstName}!"
-
-#### Comments
-
-**Avoid inline comments.** We prefer to put comments on the line above and comment the entire line. Therefore, we **do not use `/*` and `*/` to mark comments.** Instead, we use `//` and `#` to start comments. Add a space after `//` and `#` to make the first word of the comment easier to read. 
 
 #### Spacing
 
