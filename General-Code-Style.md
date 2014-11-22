@@ -4,11 +4,15 @@
 
 **Code should be written well for easy reading,** even if it takes slightly more effort to write it that way. We write code once, but we may re-read that same code many times. We frequently review our own code and read each other's code. When we have to add or change something later, we often have to read the code again to remember what it does. Our up-front investment in good code style pays off many times in the future.
 
-**With regular practice, good code style becomes effortless and natural.** You will read and understand code faster because it is cleaner, and you will become annoyed when you have to slow down to read badly formatted code. Keep your teammates happy and optimally productive by always writing in good code style.
+**With regular practice, good code style becomes effortless and natural.** You will read and understand clean code faster, and you will become annoyed when you have to slow down to read badly formatted code. Keep your teammates happy and productive by always writing in good code style.
 
 #### Linguistic Model
 
 Before we learned to write in code, we spent most of our lives reading and writing in English. **Therefore, we will attempt to make our code similar to natural English.** We will use the spacing and punctuation conventions of English where possible so that our code reads as easily as English.
+
+#### Noise Reduction
+
+**Using fewer symbols helps us focus on the logic of the code.** We prefer languages such as Ruby and CoffeeScript that allow omission of braces, parentheses, and other superfluous keywords and punctuation.
 
 #### Succinctness
 
@@ -28,10 +32,6 @@ In general, fewer lines of code are better, so we can see more of the code struc
     return unless someVariable?.match /\S/
 
 When a line runs long (over 110 columns), we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
-
-#### Noise Reduction
-
-**Using fewer symbols helps us focus on the logic of the code.** We prefer languages such as Ruby and CoffeeScript that allow omission of braces, parentheses, and other superfluous keywords and punctuation.
 
 ### Specific Guidelines
 
