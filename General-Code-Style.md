@@ -80,6 +80,6 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `{` | Hash object literal | None | `colors = {red: '#f00', blue: '#00f'}` |
 | `}` | Hash object literal | None | `ages = {'Angela': 9, 'George': 7}` |
 | `[` | Hash object  access | None | `backgroundColor = colors['red']` |
-| `]` | Hash object access | None | `age = ages[name]` |
-| `[` | Array literal | None | `foods = ['chicken', 'steak', 'fish']` |
+| `]` | Hash object access | None | `var age = ages[name];` |
+| `[` | Array literal | None | `sort(['Tom', 'Dick', 'Harry'])` |
 | `]` | Array literal | None | `sum([2, 5, 6, 8, 10, 14])` |
