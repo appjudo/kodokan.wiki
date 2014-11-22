@@ -5,7 +5,7 @@ Key concepts:
 1. We follow the [[git-flow branching model|http://nvie.com/posts/a-successful-git-branching-model/]].
 1. Our shared development branch is called `develop`.
 1. Our production (end-user-ready) branch is called `master`.
-1. **We never commit to the `develop` or `master` branches directly.**
+1. **We never commit directly to the `develop` or `master` branches.**
 
 #### Feature Branches
 
