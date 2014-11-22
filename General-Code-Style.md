@@ -91,7 +91,7 @@ However, when mixing string literals and variable expressions, **we use interpol
 
 #### Spacing
 
-**If any of the below rules conflict, favor the rule that adds space,** except at the end of a line. 
+**If any of the below spacing rules conflict, favor the rule that adds space,** except at the end of a line. 
 We do not puts spaces at the end of a line except in Markdown, to force a new-line character.
 
 **Indent using two spaces per level. Do not use tab characters.** The closing brace of a code block should have the same indentation level as the statement that opened the block. Any `else` block should start on the same line as the closing brace of the preceding `if` block.
