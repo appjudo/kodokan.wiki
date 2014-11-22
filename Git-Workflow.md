@@ -129,7 +129,7 @@ If an urgent bug is found in production, we create a hot-fix branch from the `ma
     git pull
     git checkout -b hotfix/some-description-here
 
-We make the necessary fix, then push the hot-fix branch for code review, **targeting merge to master**. After the reviewer merges to master, we also merge the hot-fix into develop and any current release branch:
+We make the necessary fix, then push the hot-fix branch for code review, **targeting merge to master**. After the reviewer approves and merges to master, we also merge the hot-fix into develop and any current release branch:
 
     git checkout develop
     git pull
