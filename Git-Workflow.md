@@ -141,9 +141,19 @@ We make the necessary fix, then push the hot-fix branch for code review, **targe
     git merge hotfix/some-description-here
     git push
 
-#### Git-flow Scripts
+#### Revising History
 
-Some people find the [[git-flow scripts|https://github.com/nvie/gitflow]] helpful, but you don't have to use them if you know what you are doing.
+With `git commit --amend` and `git rebase -i`, you can:
+
+- reword the commit message of any commit
+- rearrange the order of commits
+- squash multiple small commits into one larger commit
+- split a single commit into multiple smaller commits
+- add or remove a commit anywhere in the history
+
+**Do not revise the history of commits of shared branches** (such as `develop`, `master`, or any release). You may revise the history of your own feature branches as long as you don't touch any commits that came from the source branch (e.g. `develop` or `master`).
+
+To learn more about interactive rebase, see [[Git Tools: Rewriting History|http://git-scm.com/book/en/v2/Git-Tools-Rewriting-History]].
 
 #### Git Bisect
 
@@ -179,16 +189,6 @@ If you want to see who last touched each line of a file, run:
 
     git blame path/to/filename.here
 
-#### Git Interactive Rebase
+#### Git-flow Scripts
 
-With Git interactive rebase, you can:
-
-- rearrange the order of commits
-- reword the commit message of any commit
-- squash multiple small commits into one larger commit
-- split a single commit into multiple smaller commits
-- add or remove a commit anywhere in the history
-
-**Do not revise the history of commits of shared branches** (such as `develop`, `master`, or any release). You may revise the history of your own feature branches as long as you don't touch any commits that came from the source branch (e.g. `develop` or `master`).
-
-To learn more about interactive rebase, see [[Rewriting Git History|http://git-scm.com/book/en/v2/Git-Tools-Rewriting-History]].
+Some people find the [[git-flow scripts|https://github.com/nvie/gitflow]] helpful, but you don't have to use them if you know what you are doing.
