@@ -1,5 +1,5 @@
 ### kodokan
-#### *n.* place to study the ways of AppJudo
+##### *n.* place to study the ways of AppJudo
 
 #### Best Practices
 
