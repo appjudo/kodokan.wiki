@@ -1,0 +1,9 @@
+#### JavaScript: The Good Parts
+
+*JavaScript: The Good Parts* is one of the best resources to learn about the many problems with JavaScript and how you can make the best use of this language. Everyone should watch the video below, and the book is also an entertaining and quick read and good reference.
+
+[[Video (Presented at Google)|https://www.youtube.com/watch?v=hQVTIJBZook]]
+
+[[Book (Amazon)|http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1?ie=UTF8&qid=1416674773&sr=8-1&keywords=good+parts]].
+
+[[Crockford's JavaScript Web Site|http://javascript.crockford.com]
