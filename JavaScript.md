@@ -7,3 +7,7 @@
 [[Book (Amazon)|http://www.amazon.com/JavaScript-Good-Parts-Douglas-Crockford/dp/0596517742/ref=sr_1_1?ie=UTF8&qid=1416674773&sr=8-1&keywords=good+parts]]
 
 [[Crockford's JavaScript Web Site|http://javascript.crockford.com]]
+
+#### Important Notes
+
+**Always use the `var` keyword when first using any variable.** Variables used without `var` are defined as global variables, and **un-namespaced global variables are bad.**
