@@ -29,7 +29,7 @@ When a line runs long (over 110 columns), we break it into multiple lines so tha
 
 #### Noise Reduction
 
-**Using fewer symbols helps us focus on the logic of the code.** We prefer languages such as Ruby and CoffeeScript that allow omission of braces, parentheses, and other keywords and punctuation.
+**Using fewer symbols helps us focus on the logic of the code.** We prefer languages such as Ruby and CoffeeScript that allow omission of braces, parentheses, and other superfluous keywords and punctuation.
 
 ### Specific Guidelines
 
