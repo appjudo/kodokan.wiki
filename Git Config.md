@@ -1,5 +1,6 @@
+Add these options to your global Git config file at `~/.gitconfig`. You can override any of these options per-project by creating/editing the local repo's `.git/config` file.
+
     # Used as default for commit messages
-    # (Override in project-specific .git/config file)
     [user]
       name = Your Full Name
       email = your@email.com
