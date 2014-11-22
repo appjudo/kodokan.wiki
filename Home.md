@@ -17,7 +17,6 @@
 #### Developer Performance
 
 - [[Biohacking]]
-- [[Clean Code]]
 - [[Lists]]
 - [[Speed Reading]]
 
