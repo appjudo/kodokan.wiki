@@ -44,7 +44,7 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **Do not use abbreviations.** Your abbreviations may not make sense to someone else, and in a few months, they make not make sense to you either. We should not waste our mental energy on deciphering and remembering arbitrary abbreviations. Avoid the trouble and spell everything out.
 
-**Loop iterator variables are not excepted from this rule.** Instead of `i` and `j`, use names that describe what you are iterating, such as `rowIndex` or `userIndex`.
+**Loop iterator variables are NOT excepted from this rule.** Instead of `i` and `j`, use names that describe what you are iterating, such as `rowIndex` or `userIndex`.
 
 **There are very few allowed exceptions:** `el` (element), `url`, `uri`, `http`, `ajax`, `ssl`, and `ssh`.
 
