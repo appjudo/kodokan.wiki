@@ -1,6 +1,6 @@
 #### The Basics
 
-[[CoffeeScript.org|http://www.coffeescript.org]] has tons of examples of CoffeeScript side-by-side with its compiled JavaScript (so you can see how much code you save), along with explanations of how it works.
+[[CoffeeScript.org|http://www.coffeescript.org]] has tons of examples of CoffeeScript code side-by-side with its corresponding JavaScript (so you can see how much code you'll save).
 
 #### JavaScript: The Good Parts
 
