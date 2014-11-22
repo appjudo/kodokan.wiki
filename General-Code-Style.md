@@ -2,7 +2,7 @@
 
 **We care about code style because good style makes us faster and prevents errors.**
 
-**Code should be written well for easy reading,** even if it takes slightly more effort to write it that way. We write code once, but we may re-read that same code many times. We frequently review our own code and read each other's code. When we have to add or change something later, we often have to read the code again to remember what it does. Our up-front investment in good code style pays off many times in the future.
+**Code should be written well for easy reading,** even if it initially takes more effort to write it that way. We write code once, but we may re-read that same code many times. We frequently review our own code and read each other's code. When we have to add or change something later, we often have to read the code again to remember what it does. Our up-front investment in good code style pays off many times in the future.
 
 **With regular practice, good code style becomes effortless and natural.** You will read and understand clean code faster, and you will become annoyed when you have to slow down to read badly formatted code. Keep your teammates happy and productive by always writing in good code style.
 
