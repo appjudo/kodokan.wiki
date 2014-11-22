@@ -22,6 +22,10 @@ In most cases, **shorter code is better.** Less code means we spend less time re
 
 However, we should not sacrifice clarity just to get shorter code. Code that has been shortened with esoteric symbols can be harder to read, and abbreviations are often vague and confusing, defeating the objective of quick reading and understanding.
 
+### Specific Guidelines
+
+#### Line Breaks
+
 In general, **fewer lines of code are better,** so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, unless the statements are trivial, such as empty functions or postfix conditionals:
 
     # Ruby
@@ -35,11 +39,11 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **When a line runs long (over 110 columns),** we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
 
-### Specific Guidelines
-
 #### Variable and Function Naming
 
-**Each code language has its own naming conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our code, no matter which languages they work with.
+**Do not use abbreviations.** What makes sense to you right now will not make sense to someone else, and we should not burden each other to learn and remember our arbitrary abbreviations. In a few months, even you might not remember what your abbreviations meant, and then you'll be burdening yourself to understand them. Avoid the trouble and spell everything out. We make exceptions for only a few shorthands: `el` (element), `url`, `uri`, `http`, `ajax`, `ssl`, and `ssh`.
+
+**Each code language has its own name-case conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our code, no matter which languages they work with.
 
 In all languages, we use:
 - `ALL_CAPS_UNDERSCORE_CASE` for constant values
