@@ -10,9 +10,20 @@ Before we learned to write in code, we spent most of our lives reading and writi
 
 #### Succinctness
 
-In most cases, **shorter code is better.** Fewer lines of code means we can see more functionality on the screen at one time.
+In most cases, **shorter code is better.** Less code means we spend less time reading.
 
-Exception: When a line runs long (over 110 chars), we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling.
+In general, fewer lines of code are better, so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, unless the statements are trivial, such as empty functions or postfix conditionals:
+
+    # Ruby
+    def do_nothing; end
+
+    # JavaScript
+    var callback = function { return true; };
+
+    # CoffeeScript
+    return unless someVariable?.match /\S/
+
+When a line runs long (over 110 columns), we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
 
 #### Noise Reduction
 
