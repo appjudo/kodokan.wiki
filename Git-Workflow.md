@@ -4,6 +4,8 @@
 1. Our shared development branch is called `develop`.
 1. Our production (end-user-ready) branch is called `master`.
 1. **We never commit directly to the `develop` or `master` branches.**
+1. We use feature branches to merge new code into `develop`.
+1. We use release and bug-fix branches to merge new code into `master`.
 
 #### Feature Branches
 
