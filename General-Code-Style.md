@@ -26,7 +26,7 @@ However, we should not sacrifice clarity just to get shorter code. Code that has
 
 #### Line Breaks
 
-In general, **fewer lines of code are better,** so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, except for trivial functions and postfix conditionals:
+In general, **fewer lines of code are better,** so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, except for trivial functions and postfix conditionals and comprehensions:
 
     # Ruby
     def do_nothing; end
@@ -36,6 +36,7 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
     # CoffeeScript
     return unless someVariable?.match /\S/
+    doubles = (number * 2) for number in numbers
 
 **When a line runs long (over 110 columns),** we break it into multiple lines so that we don't have to scroll horizontally. Horizontal scrolling is worse than vertical scrolling, so we prefer to have extra lines instead of overly long lines.
 
