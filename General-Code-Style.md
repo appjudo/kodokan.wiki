@@ -57,7 +57,7 @@ In all languages, we use:
 | CSS Element IDs | `underscore_case` |
 | Java | `camelCase` |
 | JavaScript | `camelCase` |
-| jQuery Elements | `$camelCase` (`$` prefix indicates jQuery element) |
+| jQuery Elements | `$camelCase` (`$` prefix also used in Angular) |
 | Objective C | `camelCase` (follow [[Apple Coding Guidelines|https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html#//apple_ref/doc/uid/10000146-SW1]]) |
 | PHP | `camelCase` |
 | Python | `underscore_case` (follow [[PEP 8|https://www.python.org/dev/peps/pep-0008]]) |
