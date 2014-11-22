@@ -1,4 +1,4 @@
-Add these options to your global Git config file at `~/.gitconfig`. You can override any of these options per-project by creating/editing the local repo's `.git/config` file.
+Add these options to your **global Git config file** at `~/.gitconfig`. You can override any of these options per-project by creating/editing the local repo's `.git/config` file.
 
     # Used as default for commit messages
     [user]
