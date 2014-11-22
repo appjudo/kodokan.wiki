@@ -6,7 +6,7 @@
 
 **With regular practice, good code style becomes effortless and natural.** You will read and understand clean code faster, and you will become annoyed when you have to slow down to read badly formatted code. Keep your teammates happy and productive by always writing in good code style.
 
-#### Origins
+#### Influences
 
 Before we learned to write in code, we spent most of our lives reading and writing in English. **Therefore, we will attempt to make our code similar to natural English.** We will use the spacing and punctuation conventions of English where possible so that our code reads as easily as English.
 
@@ -88,6 +88,10 @@ However, when mixing string literals and variable expressions, **we use interpol
 
      # PHP
      "Hello, {$firstName}!"
+
+#### Comments
+
+**Avoid inline comments.** We prefer to put comments on the line above and comment the entire line. Therefore, we **do not use `/*` and `*/` to mark comments.** Instead, we use `//` and `#` to start comments. Add a space after `//` and `#` to make the first word of the comment easier to read. 
 
 #### Spacing
 
