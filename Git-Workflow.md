@@ -27,6 +27,12 @@ Periodically, we create a **release** branch, when we intend to release new feat
 
 We test each release branch as thoroughly as we can. If a bug is found, we create a feature branch from the release branch, make the fix, push the branch, and create a code review request **targeting the release branch.** Upon approval, the fix gets merged into the release branch.
 
+To create a feature branch from release:
+
+    git checkout release/yyyy-mm-dd
+    git pull
+    git checkout -b feature/some-description-here
+
 At any time, any developer may merge changes from release back to the develop branch. This is to keep the shared development branch up-to-date with the fixes that have been made to the release branch.
 
 When it's time to release to production, we merge the release branch into the **master** branch. The master branch is then deployed to the production environment. We tag the newly merged master branch with the name or version number of the release, such as `v2.0.1`. After that, we perform one final merge of the release branch back to the develop branch to make sure all fixes go back to develop, and then we delete that release branch and prepare to begin the next release.
