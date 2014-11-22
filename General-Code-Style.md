@@ -41,7 +41,7 @@ In all languages, we use:
 | Python | `underscore_case` (follow [[PEP 8|https://www.python.org/dev/peps/pep-0008]]) |
 | Ruby | `underscore_case` |
 | Sass mixins | `underscore_case` |
-| Sass variables | `$ALL_CAPS_CASE` |
+| Sass variables | `$ALL_CAPS_CASE` (used as constant values) |
 | Shell Scripts | `underscore_case` |
 | TypeScript | `camelCase` |
 
