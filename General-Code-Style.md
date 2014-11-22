@@ -1,0 +1,85 @@
+### Motivation
+
+**We care about code style because good style makes us faster and helps to prevent mistakes.**
+
+We write code once, but over time, we may re-read that same code many times. We review our own code, and we read each other's code. When we have to add or change something later, we often have to read the code again to remember what it does. **Therefore code should be written well for easy reading.**
+
+#### Linguistic Model
+
+Before we learned to write in code, we spent most of our lives reading and writing in English. **Therefore, we will attempt to make our code similar to natural English.** We will use the spacing and punctuation conventions of English where possible so that our code reads as easily as English.
+
+#### Succinctness
+
+In most cases, **shorter code is better.** Fewer lines of code means we can see more functionality on the screen at one time.
+
+Exception: when a line runs long, we break it into multiple lines so that we don't have to scroll horizontally. Again, the point is to see more functionality on the screen without scrolling.
+
+#### Noise Reduction
+
+**Using fewer symbols helps us focus on the logic of the code.** We prefer languages such as Ruby and CoffeeScript that allow omission of braces, parentheses, and other keywords and punctuation.
+
+### Specific Guidelines
+
+#### Spacing
+
+
+
+#### Variable and Function Naming
+
+**Each coding language has its own naming conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our codebases.
+
+In all languages except CSS/Sass, we use `CapitalizedCamelCase` for class names and `ALL_CAPS_UNDERSCORE_CASE` for constant values.
+
+| Language | Variable/Function Names |
+| -------- | ----------------------- |
+| CoffeeScript | camelCase |
+| CSS Classes | hyphen-case |
+| CSS Element IDs | underscore_case |
+| Java | camelCase |
+| JavaScript | camelCase |
+| Objective C | camelCase: argType: argType: boolean: |
+| PHP | camelCase |
+| Python | underscore_case |
+| Ruby | underscore_case |
+| Sass mixins | underscore_case |
+| Sass variables | $ALL_CAPS_CASE |
+| Shell Scripts | underscore_case |
+| TypeScript | camelCase |
+
+#### Spacing
+
+If any of the below rules conflict, **favor the rule that adds space,** except at the end of a line. 
+We do not puts spaces at the end of a line except in Markdown, to force a new-line character.
+
+Indent using two spaces per level. **Do not use tab characters.** The closing brace of a code block should have the same indentation level as the statement that opened the block. Any `else` block should start on the same line as the closing brace of the preceding `if` block.
+
+    if (condition) {
+      ...
+    } else {
+      ...
+    }
+
+**Put a space after keywords** such as `if`, `else`, `while`, `for`, `switch`, etc. This makes it easy to tell them apart from function calls. **These keywords are not functions,** and we don't want them to look like functions, because that is confusing.
+
+**Put space before and after all operators,** including `=`, `==`, `!==`,  `||`, `&&`, `|`, `&`, `^`, `+`, `-`, `*`, `/`, `**`, `<<`, `>>`, `+=`, `*=`, `/=`, `**=`, `<<=`, `>>=`, and `.`/`.=` (for PHP string concatenation).
+
+Do not put space after `!` when used to negate a boolean expression.
+
+Follow the context-specific rules below.
+
+| Symbol | Context | Before | After | Example |
+| `,` | Arg separator | NO | YES | `call(this, items, callback)` |
+| `;` | Line ending | NO | NO | `alert('Hello');` |
+| `;` | Loop statement | NO | YES | `for (var i = 0; i < MAX; i++) {` |
+| `:` | Key-value separator | NO | YES | `firstName: 'John',` |
+| `:` | Ternary operator | YES | YES | `result = condition ? 'this' : 'that'` |
+| `(` | Keyword phrase | YES | NO | `if (result) {` |
+| `)` | Keyword phrase | NO | YES | `while (condition) {` |
+| `{` | Code block | YES | YES | `function() { return true; }` |
+| `}` | Code block | YES | YES | `} else {` |
+| `{` | Hash object literal | YES | NO | `colors = {red: '#f00', blue: '#00f'}` |
+| `}` | Hash object literal | NO | YES | `ages = {'Angela': 9, 'George': 7}` |
+| `[` | Hash object  access | NO | NO | `backgroundColor = colors['red']` |
+| `]` | Hash object access | NO | NO | `age = ages[name]` |
+| `[` | Array literal | YES | NO | `foods = ['chicken', 'steak', 'fish']` |
+| `]` | Array literal | NO | NO | `['chicken', 'steak', 'fish']` + [`salad`] |
