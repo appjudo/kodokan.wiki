@@ -10,7 +10,7 @@
 
 Before we learned to write in code, we spent most of our lives reading and writing in English. **Therefore, we will attempt to make our code similar to natural English.** We will use the spacing and punctuation conventions of English where possible so that our code reads as easily as English.
 
-We also draw many of the rules below from the prevailing conventions of the worldwide programming community and top open-source projects.
+We also draw many of the rules below from the prevailing conventions of the worldwide programming community and top open-source projects. Outside references help us build consensus amongst ourselves and with newcomers to our team.
 
 #### Noise Reduction
 
