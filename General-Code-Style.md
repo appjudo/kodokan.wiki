@@ -58,6 +58,21 @@ In all languages, we use:
 | Shell Scripts | `underscore_case` |
 | TypeScript | `camelCase` |
 
+#### Strings
+
+For string literals, we prefer single quotes instead of double quotes (except in JSON; some JSON parsers don't handle single quotes correctly).
+
+However, when mixing string literals and variable expressions, **we use interpolated strings in languages that support them:**
+
+     # CoffeeScript
+     "Hello, #{firstName}!"
+
+     # Ruby
+     "Hello, #{firstName}!"
+
+     # PHP
+     "Hello, {$firstName}!"
+
 #### Spacing
 
 **If any of the below rules conflict, favor the rule that adds space,** except at the end of a line. 
@@ -96,18 +111,3 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `]` | Hash object access | None | `var age = ages[name];` |
 | `[` | Array literal | None | `sort(['Tom', 'Dick', 'Harry'])` |
 | `]` | Array literal | None | `sum([2, 5, 6, 8, 10, 14])` |
-
-#### Strings
-
-For string literals, we prefer single quotes instead of double quotes (except in JSON; some JSON parsers don't handle single quotes correctly).
-
-However, when mixing string literals and variable expressions, **we use interpolated strings in languages that support them:**
-
-     # CoffeeScript
-     "Hello, #{firstName}!"
-
-     # Ruby
-     "Hello, #{firstName}!"
-
-     # PHP
-     "Hello, {$firstName}!"
