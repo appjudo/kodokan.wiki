@@ -20,10 +20,6 @@ Exception: when a line runs long, we break it into multiple lines so that we don
 
 ### Specific Guidelines
 
-#### Spacing
-
-
-
 #### Variable and Function Naming
 
 **Each coding language has its own naming conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our codebases.
