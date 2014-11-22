@@ -32,26 +32,26 @@ In all languages except CSS/Sass, we use `CapitalizedCamelCase` for class names 
 
 | Language | Variable/Function Names |
 | -------- | ----------------------- |
-| CoffeeScript | camelCase |
-| CSS Classes | hyphen-case |
-| CSS Element IDs | underscore_case |
-| Java | camelCase |
-| JavaScript | camelCase |
-| Objective C | camelCase: argType: argType: boolean: |
-| PHP | camelCase |
-| Python | underscore_case |
-| Ruby | underscore_case |
-| Sass mixins | underscore_case |
-| Sass variables | $ALL_CAPS_CASE |
-| Shell Scripts | underscore_case |
-| TypeScript | camelCase |
+| CoffeeScript | `camelCase` |
+| CSS Classes | `hyphen-case` |
+| CSS Element IDs | `underscore_case` |
+| Java | `camelCase` |
+| JavaScript | `camelCase` |
+| Objective C | `camelCase` (follow [[Apple Coding Guidelines|https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html#//apple_ref/doc/uid/10000146-SW1]]) |
+| PHP | `camelCase` |
+| Python | `underscore_case` (follow [[PEP 8|https://www.python.org/dev/peps/pep-0008]]) |
+| Ruby | `underscore_case` |
+| Sass mixins | `underscore_case` |
+| Sass variables | `$ALL_CAPS_CASE` |
+| Shell Scripts | `underscore_case` |
+| TypeScript | `camelCase` |
 
 #### Spacing
 
-If any of the below rules conflict, **favor the rule that adds space,** except at the end of a line. 
+**If any of the below rules conflict, favor the rule that adds space,** except at the end of a line. 
 We do not puts spaces at the end of a line except in Markdown, to force a new-line character.
 
-Indent using two spaces per level. **Do not use tab characters.** The closing brace of a code block should have the same indentation level as the statement that opened the block. Any `else` block should start on the same line as the closing brace of the preceding `if` block.
+**Indent using two spaces per level. Do not use tab characters.** The closing brace of a code block should have the same indentation level as the statement that opened the block. Any `else` block should start on the same line as the closing brace of the preceding `if` block.
 
     if (condition) {
       ...
@@ -63,9 +63,9 @@ Indent using two spaces per level. **Do not use tab characters.** The closing br
 
 **Put space before and after all operators,** including `=`, `==`, `!==`,  `||`, `&&`, `|`, `&`, `^`, `+`, `-`, `*`, `/`, `**`, `<<`, `>>`, `+=`, `*=`, `/=`, `**=`, `<<=`, `>>=`, and `.`/`.=` (for PHP string concatenation).
 
-Do not put space after `!` when used to negate a boolean expression.
+**Do not put space after `!`** when used to negate a boolean expression.
 
-Follow the context-specific rules below.
+**Follow these context-specific rules:**
 
 | Symbol | Context | Before | After | Example |
 | `,` | Arg separator | NO | YES | `call(this, items, callback)` |
