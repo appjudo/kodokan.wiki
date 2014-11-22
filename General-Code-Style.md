@@ -41,7 +41,7 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 #### Variable and Function Naming
 
-**Do not use abbreviations.** What makes sense to you right now will not make sense to someone else, and we should not burden each other to learn and remember our arbitrary abbreviations. In a few months, even you might not remember what your abbreviations meant, and then you'll be burdening yourself to understand them. Avoid the trouble and spell everything out. We make exceptions for only a few shorthands: `el` (element), `url`, `uri`, `http`, `ajax`, `ssl`, and `ssh`.
+**Do not use abbreviations.** What makes sense to you right now will not make sense to someone else, and we should not burden each other to learn and remember our arbitrary abbreviations. In a few months, even you might not remember what your abbreviations meant, and then you'll be burdening yourself to understand them. Avoid the trouble and spell everything out. The following common shorthands are allowed exceptions: `el` (element), `url`, `uri`, `http`, `ajax`, `ssl`, and `ssh`.
 
 **Each code language has its own name-case conventions.** We adhere to the commonly accepted conventions of each language so that newcomers will feel at home with our code, no matter which languages they work with.
 
