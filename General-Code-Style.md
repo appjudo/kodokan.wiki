@@ -67,6 +67,7 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 **Follow these context-specific rules:**
 
 | Symbol | Context | Before | After | Example |
+| - | - | - | - | - |
 | `,` | Arg separator | NO | YES | `call(this, items, callback)` |
 | `;` | Line ending | NO | NO | `alert('Hello');` |
 | `;` | Loop statement | NO | YES | `for (var i = 0; i < MAX; i++) {` |
