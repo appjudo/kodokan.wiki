@@ -71,3 +71,7 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `,` | Arg separator | NO | YES | `call(this, items, callback)` |
 | `;` | Line ending | NO | NO | `alert('Hello');` |
 | `;` | Loop statement | NO | YES | `for (var i = 0; i < MAX; i++) {` |
+| `:` | Key-value separator | NO | YES | `firstName: 'John',` |
+| `:` | Ternary operator | YES | YES | `result = condition ? 'this' : 'that'` |
+| `(` | Keyword phrase | YES | NO | `if (result) {` |
+| `)` | Keyword phrase | NO | YES | `while (condition) {` |
