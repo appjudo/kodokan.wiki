@@ -12,7 +12,7 @@ Before we learned to write in code, we spent most of our lives reading and writi
 
 In most cases, **shorter code is better.** Less code means we spend less time reading.
 
-However, we should not sacrifice clarity just to get shorter code. Code that has been shortened with esoteric symbols can be harder to read, and abbreviations are often vague and confusing, which both defeat the objective of fast reading and understanding.
+However, we should not sacrifice clarity just to get shorter code. Code that has been shortened with esoteric symbols can be harder to read, and abbreviations are often vague and confusing, defeating the objective of quick reading and understanding.
 
 In general, fewer lines of code are better, so we can see more of the code structure and functionality at one time without scrolling. However, we should not combine statements on one line just to reduce the number of lines, unless the statements are trivial, such as empty functions or postfix conditionals:
 
