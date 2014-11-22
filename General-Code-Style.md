@@ -81,5 +81,5 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 | `}` | Hash object literal | NO | YES | `ages = {'Angela': 9, 'George': 7}` |
 | `[` | Hash object  access | NO | NO | `backgroundColor = colors['red']` |
 | `]` | Hash object access | NO | NO | `age = ages[name]` |
-| `[` | Array literal | YES | NO | `foods = ['chicken', 'steak', 'fish']` |
-| `]` | Array literal | NO | NO | `['chicken', 'steak', 'fish']` + [`salad`] |
+| `[` | Array literal | NO | NO | `foods = ['chicken', 'steak', 'fish']` |
+| `]` | Array literal | NO | NO | `['chicken', 'steak', 'fish'] + ['soup', 'salad']` |
