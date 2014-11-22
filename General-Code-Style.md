@@ -1,6 +1,6 @@
 ### Motivation
 
-**We care about code style because good style makes us faster and helps to prevent mistakes.**
+**We care about code style because good style makes us faster and prevents mistakes.**
 
 We write code once, but over time, we may re-read that same code many times. We review our own code, and we read each other's code. When we have to add or change something later, we often have to read the code again to remember what it does. **Therefore code should be written well for easy reading.**
 
