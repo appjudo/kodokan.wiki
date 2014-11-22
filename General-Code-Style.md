@@ -6,7 +6,7 @@
 
 **With regular practice, good code style becomes effortless and natural.** You will read and understand clean code faster, and you will become annoyed when you have to slow down to read badly formatted code. Keep your teammates happy and productive by always writing in good code style.
 
-#### Inspirations
+#### Origins
 
 Before we learned to write in code, we spent most of our lives reading and writing in English. **Therefore, we will attempt to make our code similar to natural English.** We will use the spacing and punctuation conventions of English where possible so that our code reads as easily as English.
 
