@@ -35,7 +35,7 @@ We also recommend that you update your branch with new stuff from `develop` at l
 
 #### Resolving Conflicts
 
-When conflicts occur, run `git status` to see which files are in conflict. Edit each conflicting file and find the `<<<<` markers that show conflicting sections. Read the sections carefully and determine which code to keep. Note that you may need to keep both parts of the conflicting code, or you may even need to rewrite portions of the conflicting code to get everything to work well together.
+When conflicts occur, run `git status` to see which files are in conflict. Edit each conflicting file and find the `<<<<` markers that show conflicting sections. Read the code carefully and determine which parts of the code to keep. Note that you may need to keep both parts of the conflicting code, or you may even need to rewrite portions of the conflicting code to get everything to work well together.
 
 After resolving all the conflicts, run `git add` on each of the conflicting files, then `git rebase --continue` to finish the rebase. 
 
