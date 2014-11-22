@@ -120,4 +120,4 @@ We do not puts spaces at the end of a line except in Markdown, to force a new-li
 
 #### File Names
 
-Except where noted in the language-specific code style guides, we use `underscore_case.ext` when naming code and other asset files (such as images, fonts, videos, etc.).
+We use `underscore_case.ext` when naming code and other asset files (such as images, fonts, videos, etc.). Some languages may override this convention, such as Java, where each class file is named as `CapitalizedCamelCase.java` to match the name of the class contained.
