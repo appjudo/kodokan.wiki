@@ -59,6 +59,8 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 #### Variable and Function Names
 
+**Do not use `my` as a name prefix.**
+
 Boolean variables should be named as adjectives or as phrases starting with `is`, `has`, or `can`:
 
     hidden
@@ -75,8 +77,6 @@ If the function takes arguments, it's helpful if the last word of the function n
 
     disableUser(user)
     getSummaryFromWebPage(httpResponse.body)
-
-**Do not use `my` as a name prefix.**
 
 #### Abbreviations
 
