@@ -57,13 +57,34 @@ In general, **fewer lines of code are better,** so we can see more of the code s
 
 **Write comments in whole sentences** with first letter capitalized and ending periods.
 
+#### Variable and Function Names
+
+Boolean variables should be named as adjectives or as phrases starting with `is`, `has`, or `can`:
+
+    hidden
+    disabled
+    isLoggedIn
+    hasAccessRights
+    canDeleteItems
+
+Other variables (excluding booleans and functions) should have names that end in a noun word describing what kind of data is stored in the variable. Be specific: if a variable contains a link to an image, a good name would be `imageUrl`, but `image` is not specific enough because it implies that the variable itself contains raw image data. After choosing a specific end word, prefix adjectives to the variable name as needed to prevent ambiguity.
+
+Function names should start with a present-tense verb.
+
+If the function takes arguments, it's helpful if the last word of the function name describes the first argument:
+
+    disableUser(user)
+    getSummaryFromWebPage(httpResponse.body)
+
+**Do not use `my` as a name prefix.**
+
 #### Abbreviations
 
 **Do not use abbreviations.** Your abbreviations may not make sense to someone else, and in a few months, they may not make sense to you either. We should not waste our mental energy on deciphering and remembering arbitrary abbreviations. Avoid the trouble and spell everything out.
 
 **Loop iterator variables are NOT excepted from this rule.** Instead of `i` and `j`, use names that describe what you are iterating, such as `rowIndex` or `userIndex`.
 
-**There are very few allowed exceptions:** `el` (element), `url`, `uri`, `http`, `ajax`, `json`, `ssl`, and `ssh`.
+**There are very few allowed exceptions:** `el` (element), `arg` (argument), `attr` (attribute), `param` (parameter), `url`, `uri`, `http`, `ajax`, `json`, `ssl`, and `ssh`.
 
 #### Variable and Function Case
 
