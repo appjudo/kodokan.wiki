@@ -35,7 +35,7 @@ Add these options to your **global Git config file** at `~/.gitconfig`. You can 
       rbc = rebase --continue
       rba = rebase --abort
       cp = cherry-pick
-      cpc = cherry-pick --abort
+      cpc = cherry-pick --continue
       cpa = cherry-pick --abort
       gr = log --graph --decorate --oneline --all
 
