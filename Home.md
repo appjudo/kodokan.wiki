@@ -1,6 +1,7 @@
 ### kodokan
 ##### *n.* place to study the ways of AppJudo  
-(based on the Kodokan school of judo in Tokyo; from Japanese *ko* "to lecture", *do* "way", *kan* "public building")
+based on the original *Kodokan* school of judo in Tokyo;  
+*kodokan* from Japanese *ko* "to lecture", *do* "way", *kan* "public building"
 
 #### Core Techniques and Practices
 
