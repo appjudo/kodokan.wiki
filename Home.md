@@ -15,12 +15,6 @@ from Japanese *ko* "to lecture", *do* "way", *kan* "public building"
   - [[Objective C]]
   - [[Python]]
 
-#### Developer Performance
-
-- [[Biohacking]]
-- [[Lists]]
-- [[Speed Reading]]
-
 #### Web UI Performance
 
 Speed, Performance, and Human Perception  
