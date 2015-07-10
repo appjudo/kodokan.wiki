@@ -33,4 +33,4 @@ These supplements are building blocks to produce more serotonin in your brain.  
 
 #### Water
 
-You've heard it many times, but it's true: drink lots of water to keep your body functioning well. They say that when you start to feel thirsty, you're already getting dehydrated.  Drink clean, filtered water.  Bottled water can be convenient to store in multiple rooms for easy reach of wherever you may be working, so you can avoid waiting on filter pitcher refills or even getting up to fill your glass from a refrigerator filter.
+You've heard it many times, but it's true: drink lots of water to keep your body functioning well. They say that when you start to feel thirsty, you're already getting dehydrated.  Drink clean, filtered water.  Bottled water can be convenient to store in multiple rooms for easy reach of wherever you may be working, so you can avoid waiting on filter pitcher refills or even getting up to fill your glass from a sink or refrigerator filter.
