@@ -1,6 +1,8 @@
 
 Biohacking is the practice of hacking our biology to optimize performance.  This section covers supplements and routines that can help you work at a higher level and sustain it longer.
 
+The following is not medical advice. Please consult your physician to help you determine what's appropriate for you.
+
 #### Vitamin C
 
 Mega doses of vitamin C (such as 3,000 mg, 2-3x per day) can help to ward off colds and other illnesses, cleanse the liver, regenerate skin and other tissue, and isolate and rid harmful free radicals from the body.  Taking 4,000 mg at the first signs of a cold may stop it completely.  If a cold has already taken hold, hourly doses of 3,000 mg can greatly accelerate recovery.  It's also a decent hangover cure, in two to three hourly doses of 5,000 mg.
