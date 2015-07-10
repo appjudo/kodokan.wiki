@@ -10,10 +10,8 @@ from Japanese *ko* "to lecture", *do* "way", *kan* "public building"
   - [[General Code Style]]
   - [[JavaScript]]
   - [[CoffeeScript]]
-  - [[CSS, SCSS, Sass]]
-  - [[Slim, Skim, Plim]]
-  - [[Objective C]]
-  - [[Python]]
+  - [[Objective C]](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html)
+  - [[Python]](https://www.python.org/dev/peps/pep-0008/)
 
 #### Web UI Performance
 
