@@ -31,6 +31,16 @@ However, be careful with higher doses, because you may deplete your serotonin su
 
 These supplements are building blocks to produce more serotonin in your brain.  They help to restore the serotonin used up by L-Tyrosine.  Serotonin helps you feel calm, happy, peaceful... and ready to sleep.  So it's best to take these supplements just before bedtime.  They'll get your serotonin levels up so that you can take your L-Tyrosine in the morning.
 
+#### Zinc
+
+Zinc helps to boost your immune system to ward off illnesses.
+
+#### Magnesium
+
+Magnesium helps the body manage cholesterol and maintain healthy blood pressure. It is also used to treat a variety of conditions, including attention deficit-hyperactivity disorder (ADHD), anxiety, chronic fatigue syndrome (CFS), Lyme disease, fibromyalgia, leg cramps during pregnancy, diabetes, kidney stones, migraine headaches, weak bones (osteoporosis), premenstrual syndrome (PMS), altitude sickness, urinary incontinence, restless leg syndrome, asthma, hayfever, multiple sclerosis, and for preventing hearing loss.
+
+If you have ever taken fluoroquinolone antibiotics (Cipro, Levaquin, Avelox, Vigamox, and others), you may have experienced dangerous side effects including tendon rupture, heart palpitations, muscle spasms, and mental impairments, which may persist for months or years after use of the drug. It has been theorized that use of fluoroquinolone antibiotics causes a severe depletion of magnesium stores in the body, which results in the failure of various cellular functions. Some people afflicted with fluoroquinolone side effects have reported improvement or even complete recovery by taking magnesium supplements.
+
 #### Water
 
 You've heard it many times, but it's true: drink lots of water to keep your body functioning well. They say that when you start to feel thirsty, you're already getting dehydrated.  Drink clean, filtered water.  Bottled water can be convenient to store in multiple rooms for easy reach of wherever you may be working, so you can avoid waiting on filter pitcher refills or even getting up to fill your glass from a sink or refrigerator filter.
